@@ -1,5 +1,5 @@
 # 💫 About Me:
-My name is Héctor Chumba, and I am currently in the third semester of my degree in Computer Systems Engineering.<br><br>I am highly interested in programming and software development, areas in which I am constantly learning and strengthening my skills.<br>I have basic knowledge of PHP and Python, as well as experience with GML (GameMaker Language) focused on video game development.<br><br>In addition, I would like to further my studies in backend development with JavaScript, while also gaining knowledge in HTML and CSS, covering both page structuring with tags and web design through styling.
+My name is Héctor Chumba, and I am currently in the fourd semester of my degree in Computer Systems Engineering.<br><br>I am highly interested in programming and software development, areas in which I am constantly learning and strengthening my skills.<br>I have basic knowledge of PHP and Python, as well as experience with GML (GameMaker Language) focused on video game development.<br><br>In addition, I would like to further my studies in backend development with JavaScript, while also gaining knowledge in HTML and CSS, covering both page structuring with tags and web design through styling.
 
 
 ## 🌐 Socials:
